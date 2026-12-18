@@ -17,13 +17,13 @@ vera-ecosystem/                  ← umbrella directory (not a git repo itself)
 │   └── AGENTS.md
 ├── vera-specs/                  ← specifications (git repo)
 │   ├── AGENTS.md
-│   ├── business-logic.md        ← current proposed requirements
-│   ├── db-design-choices.md     ← offline-first database decisions
-│   ├── db-schema/               ← versioned full snapshots and forward migrations
+│   ├── analysis/business-logic.md        ← current proposed requirements
+│   ├── design/db-design-choices.md     ← offline-first database decisions
+│   ├── design/db-schema/               ← versioned full snapshots and forward migrations
 │   │   └── v1.0.0.sql           ← initial MVP schema snapshot
-│   ├── git-guidelines.md        ← commit and versioning conventions
-│   ├── sense-making.md          ← environmental scanning prompt
-│   └── skills/                  ← this folder: operational knowledge
+│   ├── development/git-guidelines.md        ← commit and versioning conventions
+│   ├── planning/sense-making.md          ← environmental scanning prompt
+│   └── development/skills/                  ← this folder: operational knowledge
 │       ├── 00_INDEX.md
 │       ├── INBOX.md
 │       ├── 01_ARCHITECTURE.md
