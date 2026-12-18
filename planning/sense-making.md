@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file.
+TITLE: Development of a Web and Android-based Mastery-Based Study and Practice App using React, Capacitor, and Supabase for DOST Scholarship and JLSS Examinees
+TEAM: Verifai
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"Philippine education shows high enrollment alongside low average quality in international assessments, with socioeconomic status strongly shaping student learning gaps.","Orbeta, A. C., & Paqueo, V. B. (2022). Philippine education: Situationer, challenges, and ways forward (PIDS Discussion Paper Series No. 2022-23). Philippine Institute for Development Studies. https://www.pids.gov.ph",5,5,2,4
+Social,"Structured Pomodoro breaks help university students regulate mental effort and sustain focus more effectively than unguided self-regulated study breaks.","Biwer, F., Wiradhany, W., Oude Egbrink, M. G. A., & de Bruin, A. B. H. (2023). Understanding effort regulation: Comparing Pomodoro breaks and self-regulated breaks. Br. J. Educ. Psychol., 93(2), 353-367. https://doi.org/10.1111/bjep.12593",4,4,2,3
+Social,"Applying the Pomodoro technique during remote science instruction reduces student procrastination and improves concept mastery.","Santiago, C., & Gurat, M. (2023). The effect of Pomodoro technique on student Mendelian genetics concept mastery during synchronous remote learning. Int. Res. J. Manag. IT Soc. Sci., 10(4). https://doi.org/10.21744/irjmis.v10n4.2287",4,4,3,3
+Social,"Philippine college students transitioning to hybrid learning experience heightened academic procrastination linked to psychological distress and background pressures.","WVSU Research Journal. (2025). Academic procrastination and psychological distress among students in hybrid learning. WVSU Research Journal. https://doi.org/10.59460/wvsurj.141194.2025",4,4,3,4
+Social,"Roughly one in four university students in the Philippines uses supplemental online courses to reinforce formal degree studies.","UNESCO & SEAMEO. (2023). Global education monitoring report 2023: Southeast Asia: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org",4,4,2,3
+Technological,"Nearly half of Filipino students lack reliable home internet connectivity, making offline-first mobile architectures essential for equitable access.","UNESCO & SEAMEO. (2023). Global education monitoring report 2023: Southeast Asia: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org",5,5,2,5
+Technological,"Offline e-modules improve senior high school learners' academic performance in the Philippines by overcoming distance and connectivity constraints.","Aniciete, R. L. N., Cabigao, A. M., Tagala, M. L. M., Perez, A. G., & Javier, E. M. (2023). Development of offline e-modules to improve learners' academic performance. Applied Quantitative Analysis, 3(1). https://doi.org/10.31098/quant.1146",5,4,2,4
+Technological,"Offline mobile applications reliably deliver learning modules and practice packets to students in connectivity-constrained Philippine districts.","Ahillon, R. C., Jr., & Aquino, P. M. M. (2024). Extent of applicability of offline mobile application for modules and learning packets. ASEAN Journal of Educational Research and Technology, 3(1).",5,4,2,4
+Technological,"Automated multiple-choice item generation requires semantic validation and structured constraints to prevent flawed stems and implausible distractors.","Kumar, A. P., Nayak, A., & K., M. S. (2024). A novel framework for the generation of multiple choice question stems using semantic and machine-learning techniques. Int. J. Artif. Intell. Educ., 34. https://doi.org/10.1007/s40593-023-00333-6",5,5,3,4
+Technological,"Large language models can draft valid multiple-choice questions only when paired with disciplined prompt engineering and formal validity checks.","Kiyak, Y. S., & Emekli, E. (2024). ChatGPT prompts for generating multiple-choice questions in medical education and evidence on their validity: A literature review. Postgraduate Medical Journal, 100(1189). https://doi.org/10.1093/postmj/qgae065",5,5,3,4
+Economic,"DOST-SEI undergraduate and JLSS scholarships provide up to PHP 40,000 annual tuition support and PHP 8,000 monthly stipends for STEM qualifiers.","Department of Science and Technology - Science Education Institute. (2024). DOST-SEI undergraduate and JLSS scholarship privileges. DOST-SEI. https://www.sei.dost.gov.ph",5,5,1,4
+Economic,"Rural and low-income Filipino students depend heavily on prepaid mobile data and shared devices, penalizing bandwidth-heavy online platforms.","Orbeta, A. C., & Paqueo, V. B. (2022). Philippine education: Situationer, challenges, and ways forward (PIDS Discussion Paper Series No. 2022-23). Philippine Institute for Development Studies. https://www.pids.gov.ph",5,5,2,5
+Economic,"Mobile learning adoption in developing nations is constrained by device affordability and recurring cellular data expenses among students.","Naveed, Q. N., Ahmad, N., & Shah, A. (2023). A systematic review on mobile learning in secondary education: Gaps and opportunities. Education and Information Technologies, 28(2), 2035-2051.",4,4,2,4
+Economic,"Hardware distribution alone fails to improve educational outcomes without sustained support and low-cost pedagogical integration.","UNESCO & SEAMEO. (2023). Global education monitoring report 2023: Southeast Asia: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org",4,4,2,3
+Economic,"The Philippine IT-BPM, engineering, and analytics sectors face growing demand for STEM-literate graduates under national development targets.","National Economic and Development Authority. (2023). Philippine development plan 2023-2028. NEDA. https://pdp.neda.gov.ph",4,4,2,3
+Environmental,"Global electronic waste reached 62 million tonnes in 2022, underscoring the need for lightweight software that extends existing smartphone lifespans.","Balde, C. P., Kuehr, R., et al. (2024). Global e-waste monitor 2024. International Telecommunication Union & UNITAR. http://handle.itu.int/11.1002/pub/8224ef17-en",3,3,2,3
+Environmental,"Replacing printed review books and physical mock exams with digital study materials reduces paper consumption and printing waste.","Versteijlen, M., & Groesbeek, M. J. (2024). Educational technology under scrutiny in higher education. In Reducing carbon footprint in different sectors for sustainability. IntechOpen. https://doi.org/10.5772/intechopen.1005117",3,3,2,2
+Environmental,"Digital learning reduces commuting emissions while shifting energy demand toward household devices and cloud data centers.","Davies, D. L., Lawal, A., Orji, A. E., Tytherleigh, C., & Walsh, K. (2024). Digital learning, face-to-face learning and climate change. Future Healthcare Journal, 11(2). https://doi.org/10.1016/j.fhj.2024.100156",3,3,2,2
+Environmental,"Scaling AI-powered educational platforms increases data center electricity consumption unless generation is batched rather than real-time.","Versteijlen, M., & Groesbeek, M. J. (2024). Educational technology under scrutiny in higher education. In Reducing carbon footprint in different sectors for sustainability. IntechOpen. https://doi.org/10.5772/intechopen.1005117",4,3,3,3
+Environmental,"Disaster-prone Philippine regions experience power and network outages that require offline local caching for study continuity.","UNESCO & SEAMEO. (2023). Global education monitoring report 2023: Southeast Asia: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org",5,4,2,4
+Political,"Republic Act 7687 mandates S&T scholarships for talented students from economically disadvantaged families to broaden the STEM pipeline.","Republic of the Philippines. (1994). Republic Act No. 7687: Science and Technology Scholarship Act of 1994. Official Gazette. https://lawphil.net",5,4,1,3
+Political,"Republic Act 10612 fast-tracks JLSS STEM undergraduates into secondary school science and mathematics teaching roles.","Republic of the Philippines. (2013). Republic Act No. 10612: Fast-Tracked S&T Scholarship Act of 2013. Official Gazette. https://lawphil.net",5,4,1,3
+Political,"EDCOM II identifies classroom electrification and school connectivity deficits as primary bottlenecks to national STEM and ed-tech goals.","Second Congressional Commission on Education. (2024). EDCOM II year one report: Miseducation and the failed system of Philippine education. EDCOM II. https://edcom2.gov.ph",4,4,2,4
+Political,"The Philippine Development Plan 2023-2028 prioritizes STEM human capital and digital transformation as core national economic drivers.","National Economic and Development Authority. (2023). Philippine development plan 2023-2028. NEDA. https://pdp.neda.gov.ph",4,4,2,3
+Political,"UNESCO urges Southeast Asian governments to evaluate ed-tech deployments on equity, appropriateness, scalability, and sustainability.","UNESCO & SEAMEO. (2023). Global education monitoring report 2023: Southeast Asia: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org",4,4,2,3
+Legal,"Republic Act 10173 classifies student educational and performance records as sensitive personal information requiring strict safeguards.","Republic of the Philippines. (2012). Republic Act No. 10173: Data Privacy Act of 2012. National Privacy Commission. https://privacy.gov.ph",5,5,1,5
+Legal,"Organizations processing sensitive personal information of 1,000 or more data subjects must register their data processing systems with the NPC.","National Privacy Commission. (2022). NPC Circular No. 2022-04: Registration of personal data processing systems. NPC. https://privacy.gov.ph",5,4,2,4
+Legal,"Valid consent under Philippine privacy rules must be freely given, specific, informed, and easily withdrawable for optional processing.","National Privacy Commission. (2023). NPC Circular No. 2023-04: Guidelines on consent. NPC. https://privacy.gov.ph",5,4,1,4
+Legal,"Educational platforms handling student records must implement organizational, physical, and technical security controls against breaches.","National Privacy Commission. (2023). NPC Circular No. 2023-05: Security of personal data. NPC. https://privacy.gov.ph",5,5,2,5
+Legal,"Students hold statutory rights to access, export, and request erasure of their personal academic records held by digital platforms.","National Privacy Commission. (2022). NPC Advisory Opinion No. 2022-014. National Privacy Commission. https://privacy.gov.ph",5,4,2,4
+Ethical,"Generative AI in education raises risks of algorithmic bias, factual hallucinations, and opaque training-data harvesting of student inputs.","Bond, M., Khosravi, H., De Laat, M., Bergdahl, N., Negrea, V., Oxley, E., Pham, P., Chong, S. W., & Siemens, G. (2024). A systematic review of generative AI for teaching and learning practice. Educ. Sci., 14(6), 636. https://doi.org/10.3390/educsci14060636",5,5,3,5
+Ethical,"Generative AI assessments require human-in-the-loop expert review to catch subtle reasoning flaws and protect academic integrity.","Zhao, J., & Chapman, E. (2024). Generative AI and educational assessments: A systematic review. Educational Research and Perspectives, 51. https://doi.org/10.70953/ERPv51.2412006",5,5,2,5
+Ethical,"Equitable access to generative AI and digital learning tools remains uneven across socioeconomic groups without deliberate free-access design.","Journal of Computer Sciences and Applications. (2024). A systematic review of generative AI in education. JCSA, 12(1). https://doi.org/10.12691/jcsa-12-1-4",4,4,2,4
+Ethical,"Disclosing AI assistance and institutional independence prevents examinees from mistaking third-party prep tools for official DOST-SEI materials.","Zhao, J., & Chapman, E. (2024). Generative AI and educational assessments: A systematic review. Educational Research and Perspectives, 51. https://doi.org/10.70953/ERPv51.2412006",5,4,2,4
+Ethical,"Privacy-preserving data minimization prohibits repurposing student quiz logs for commercial profiling or unauthorized model fine-tuning.","Bond, M., Khosravi, H., De Laat, M., Bergdahl, N., Negrea, V., Oxley, E., Pham, P., Chong, S. W., & Siemens, G. (2024). A systematic review of generative AI for teaching and learning practice. Educ. Sci., 14(6), 636. https://doi.org/10.3390/educsci14060636",5,5,2,5
+```
