@@ -1,26 +1,63 @@
-# VERA Pitch Deck: Content, Sources, and Flags
+# VERA Pitch Deck Content
 
-Deck file: `analysis/Pitch Deck.pptx` (7 slides, 16:9, editable; speaker notes carry the same source mapping).
+Deck file: `analysis/Pitch Deck.pptx` (7 slides, 16:9, editable). Speaker notes carry each slide's sources.
 
-## Fonts and type scale
-- Primary (sans-serif): **Calibri**. Secondary (serif, taglines): **Georgia**. Both ship with Office, so nothing to install.
-- Title 34-40 pt bold, tagline 22-24 pt, headings 24-28 pt, body 18-24 pt, footnotes 11-12 pt. Mockup UI text is graphic content and is smaller by design.
-- Palette: navy `0B1B34` dominant, blue `2B6FC0`, teal `3DBFCF`, mint `7ADBB8`, amber `F2B84B` accent. Dark title/closing slides, light content slides.
+## Design
+- Fonts: **Calibri** (primary, sans-serif) and **Georgia** (secondary, serif, for taglines). Both ship with Office.
+- Type scale: title 34-40 pt bold, tagline 22-24 pt, headings 24-28 pt, body 18-24 pt, footnotes 11-12 pt.
+- Palette: navy `0B1B34`, blue `2B6FC0`, teal `3DBFCF`, mint `7ADBB8`, amber `F2B84B`. Dark title and closing slides, light content slides.
+- Visuals: phone mockups drawn from the spec (study calendar, practice with hint, mastery tiers), large key numbers, and a market funnel. Replace mockups with live app screenshots when available.
 
-## Slide to artifact map
-| # | Slide | Content | Supporting artifacts in vera-specs |
-|---|---|---|---|
-| 1 | Name, tagline, contact | VERA; "Prepare with purpose. Master every topic."; `[contact email]` | `analysis/business-logic.md` (Project Details, DOST-SEI disclaimer) |
-| 2 | Problem | Nearly 1 in 2 lack reliable home internet; 1 in 4 use supplemental online courses; PHP 8,000/mo stipend and up to PHP 40,000/yr tuition at stake | `planning/sense-making.md` (UNESCO & SEAMEO 2023; DOST-SEI 2024; Biwer et al. 2023; WVSU 2025) |
-| 3 | Solution | Plan, Practice, Master, Offline; MVP 48 subtopics, ~1,200 questions | `analysis/business-requirements.md`, `analysis/use-case-model.md` (C-G, J), `analysis/business-logic.md` |
-| 4 | Market | 97,617 Undergraduate + 11,592 JLSS = 109,209 TAM; SOM ~1,092 at 1% | `planning/market-evidence.md` |
-| 5 | Business model | Free MVP; PHP 99 x 500 from Y2; PHP 25,000 x 2 from Y3; PHP 99,500/yr from Y3 | `planning/feasibility-analysis.md`, `analysis/business-logic.md` (no paywall) |
-| 6 | Team | Technical Lead, Android Developer, Back-end Developer (`[team emails]`), 3 content review domains, stack | `planning/feasibility-analysis.md` (Staff), `analysis/business-logic.md`, `analysis/use-case-model.md`, `analysis/project-estimation*.md` |
-| 7 | Call to action | "Make every study session count." Free, offline, built for DOST; Year 1 pilot target ~1,092 examinees (1% SOM) and Year 3 pilot with 2 SUCs | `analysis/business-logic.md`, `planning/market-evidence.md`, `planning/feasibility-analysis.md` |
+## Slides
 
-## Remaining Operational / Visual Items
-1. **Contact and team placeholders (slides 1, 6, 7):** `[contact email]` and `[team emails]` are intentionally left as placeholders until team members confirm their preferred addresses.
-2. **Team bios & photos (slide 6):** The repo documents roles only (`Technical Lead`, `Android Developer`, `Back-end Developer`, and 3 Content Reviewers). Add member names, photos, and qualifications manually before presenting.
-3. **Profitability framing (slide 5):** The Conservative baseline in `planning/feasibility-analysis.md` yields `-PHP 6,039,715` NPV with no 10-year payback under full Year 4-10 salaries; slide 5 states this transparently and notes that `Conventional Tech` founder salary deferral or higher SUC institutional licensing is required for break-even.
-4. **Screenshots (slides 1, 3):** Slides 1 and 3 currently use spec-based UI mockups and a sample practice question. Replace with live app screenshots once `vera-web` / `vera-android` implementation progresses beyond scaffolding.
-5. **Problem slide speaking notes (slide 2):** Pomodoro effort-regulation and procrastination findings (Biwer et al., 2023; WVSU Research Journal, 2025) are documented in `planning/sense-making.md` for speaker delivery rather than adding dense text to the slide.
+### 1. Name, tagline, contact
+- **VERA**: "Prepare with purpose. Master every topic."
+- An offline-first, mastery-based study companion for DOST scholarship and JLSS examinees.
+- Presented by Verifai. `[contact email]`
+- Sources: `analysis/business-logic.md`
+
+### 2. Problem: exam prep is unstructured, offline-hostile, and high-stakes
+- **Nearly 1 in 2** Filipino students lack reliable home internet (UNESCO & SEAMEO, 2023).
+- **1 in 4** university students already use supplemental online courses (UNESCO & SEAMEO, 2023).
+- **PHP 8,000 / month** stipend plus up to PHP 40,000 yearly tuition support rides on the exam (DOST-SEI, 2024).
+- Gap: accessible, structured, measurable preparation.
+- Speaking points: structured Pomodoro breaks help students regulate effort and sustain focus (Biwer et al., 2023); Pomodoro structure reduced procrastination and improved concept mastery (Santiago & Gurat, 2023); Philippine college students report heightened academic procrastination (WVSU Research Journal, 2025).
+- Sources: `planning/sense-making.md`
+
+### 3. Solution: Vera turns practice into measurable progress
+- **Plan**: four-phase calendar with slip recovery.
+- **Practice**: hints and worked solutions.
+- **Master**: five mastery tiers, spaced review, mock exams.
+- **Offline**: download packs, sync on reconnect.
+- MVP content: 48 subtopics, about 1,200 questions.
+- Sources: `analysis/business-requirements.md`, `analysis/use-case-model.md`, `analysis/business-logic.md`
+
+### 4. Market opportunity
+- 97,617 undergraduate examinees + 11,592 JLSS examinees = **109,209** combined annual exam pool (TAM).
+- SOM: about **1,092** pilot users (1%), the Year 1 free-access pilot target.
+- Footnote: PRCBoard (2026) and The Summit Express (2025); the pools are from different years and examinees may overlap.
+- Sources: `planning/market-evidence.md`
+
+### 5. Business model: free to start, paid tiers carry it to break-even
+- **Free MVP**: no paywall, no payment gateway.
+- **Season Pass**: PHP 249/year, 1,000 buyers in Year 2 growing to 6,000 by Year 5 (0.9% to 5.5% of TAM).
+- **SUC Cohort License (add-on)**: PHP 25,000/year, 2 universities in Year 3 and 4 from Year 5, about 6% of Year 10 inflows.
+- **Break-even**: payback in Year 7, NPV +PHP 334,999 at a 10% discount rate, with team pay ramping with revenue from Year 4 (Conventional Tech).
+- Footnote: assumed prices and volumes, not forecasts, validated in the Year 1 pilot. Slower adoption or lower prices push NPV below zero.
+- Sources: `planning/feasibility-analysis.md`, `planning/market-evidence.md`, `analysis/business-logic.md`
+
+### 6. Team
+- Technical Lead, Android Developer, Back-end Developer (`[team email]` for each).
+- Content review: Mathematics, Science, English and Logical Reasoning.
+- Stack: React, Capacitor, Supabase, Gemini batch AI.
+- Documented plan: 10 use cases, 7 actors, COSMIC and IFPUG estimates.
+- Contact: `[contact email]`. Names and photos to be added.
+- Sources: `planning/feasibility-analysis.md`, `analysis/business-logic.md`, `analysis/use-case-model.md`, `analysis/project-estimation*.md`
+
+### 7. Call to action
+- **MAKE EVERY STUDY SESSION COUNT.**
+- Prepare smarter. Practice consistently. Master with Vera.
+- Year 1 pilot: about 1,092 examinees. Year 3 pilot: 2 SUC licences.
+- Free to start. Works offline. Built for DOST.
+- VERA by Verifai, `[contact email]`
+- Sources: `planning/market-evidence.md`, `planning/feasibility-analysis.md`, `analysis/business-logic.md`
