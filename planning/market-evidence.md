@@ -14,8 +14,8 @@ TEAM: Verifai
 ## Serviceable Obtainable Market (SOM) and Pilot Targets
 
 - **Year 1 Free-Access Pilot Target (1% SOM):** ~1,092 active examinees across Web and Android during the initial scholarship season (`0` student paywall; matches `analysis/business-logic.md` out-of-scope rules).
-- **Year 2 Post-MVP Supporter Target:** 500 optional supporter mock-pack adopters at PHP 99/year (`PHP 49,500/year`, matches `planning/feasibility-analysis.md`).
-- **Year 3 Institutional Pilot Target:** 2 State Universities and Colleges (SUCs) licensing JLSS review cohorts at PHP 25,000/year (`PHP 50,000/year`, matches `planning/feasibility-analysis.md`).
+- **Post-MVP Season Pass Target:** 1,000 buyers in Years 2-3 (0.9% of TAM), 3,000 in Year 4 (2.7%), and 6,000 from Year 5 (5.5%) at PHP 249/year (matches `planning/feasibility-analysis.md`; target to validate in the Year 1 pilot).
+- **Institutional Target:** 2 State Universities and Colleges (SUCs) licensing JLSS review cohorts at PHP 25,000/year from Year 3, growing to 4 SUCs from Year 5; a minor add-on, about 6% of Year 10 inflows (matches `planning/feasibility-analysis.md`).
 
 ## Sources
 
